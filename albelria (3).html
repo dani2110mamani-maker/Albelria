@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#173b32">
+  <meta name="description" content="ALBELRIA crea menús QR, catálogos digitales y páginas web para negocios. Soluciones digitales claras, accesibles y profesionales.">
+  <meta name="robots" content="index, follow">
+  <title>ALBELRIA | Soluciones digitales para tu negocio</title>
+  <style>
+    :root{--ink:#172923;--green:#173b32;--green2:#285747;--cream:#f7f5ef;--paper:#fffefa;--muted:#68756e;--line:#e5e7df;--gold:#c6a66b}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;background:var(--cream);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.55}
+    a{color:inherit;text-decoration:none} .wrap{width:min(1120px,calc(100% - 40px));margin:auto}
+    .nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .brand{font-family:Georgia,serif;font-size:27px;letter-spacing:2px;font-weight:700;color:var(--green)}
+    .navlinks{display:flex;gap:25px;color:#526158;font-size:14px}.navlinks a:hover{color:var(--green)}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:13px 19px;border-radius:9px;background:var(--green);color:white;font-weight:650;font-size:14px;border:1px solid var(--green);transition:.2s}
+    .btn:hover{background:var(--green2);transform:translateY(-1px)}.btn.light{background:transparent;color:var(--green)}.btn.light:hover{background:#edf0e9}
+    .hero{padding:75px 0 82px;background:radial-gradient(ellipse at 80% 15%,#e4e9dc 0,transparent 42%),var(--cream)}
+    .hero-grid{display:grid;grid-template-columns:1.12fr .88fr;gap:55px;align-items:center}
+    .eyebrow{font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--green2);font-weight:750}
+    h1{font-family:Georgia,serif;font-weight:500;font-size:clamp(42px,6vw,68px);line-height:1.05;letter-spacing:-1.8px;margin:17px 0 20px}
+    h1 em{color:var(--green2);font-style:normal} .lead{font-size:18px;color:#5b6961;max-width:570px;margin:0 0 28px}
+    .hero-actions{display:flex;gap:12px;flex-wrap:wrap}.micro{font-size:12px;color:var(--muted);margin-top:18px}
+    .showcase{background:var(--green);border-radius:22px;padding:26px;color:white;box-shadow:0 24px 55px #173b3224;transform:rotate(1deg)}
+    .showcase-top{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #ffffff35;padding-bottom:18px;font-size:12px;color:#d5e1d9;letter-spacing:1px}
+    .mock{margin-top:22px;background:#f8f6ef;color:var(--ink);border-radius:14px;padding:20px}
+    .mock-label{font-size:10px;letter-spacing:1.7px;color:#718078;font-weight:700}.mock h3{font-family:Georgia,serif;font-size:28px;font-weight:500;margin:9px 0}
+    .mock-row{display:flex;justify-content:space-between;border-top:1px solid #e3e4dc;padding:11px 0;font-size:13px}
+    .mock-tag{display:inline-block;background:#e8eee5;color:#315441;padding:6px 10px;border-radius:30px;font-size:11px;margin-top:7px}
+    section{padding:78px 0}.section-head{max-width:650px;margin-bottom:34px}.section-head h2{font:500 clamp(32px,4vw,44px)/1.12 Georgia,serif;margin:10px 0 12px}.section-head p{color:var(--muted);margin:0}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:var(--paper);border:1px solid var(--line);border-radius:15px;padding:25px;display:flex;flex-direction:column;min-height:300px}
+    .icon{width:43px;height:43px;border-radius:12px;background:#eaf0e8;color:var(--green);display:grid;place-items:center;font-size:21px}
+    .card h3{font:500 23px Georgia,serif;margin:19px 0 8px}.card p{color:var(--muted);font-size:14px;margin:0 0 20px}
+    .price{font-size:29px;font-weight:750;color:var(--green);margin-top:auto}.price small{font-size:12px;font-weight:500;color:var(--muted)}
+    .card .btn{margin-top:17px;width:100%}
+    .band{background:#e9ede5}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:25px}.step{border-top:1px solid #cbd4c8;padding-top:18px}.num{font:italic 25px Georgia;color:#9a835d}.step h3{font:500 21px Georgia;margin:9px 0}.step p{font-size:14px;color:var(--muted);margin:0}
+    .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}.about-panel{background:var(--green);color:white;border-radius:18px;padding:34px}.about-panel h3{font:500 30px Georgia;margin:0 0 12px}.about-panel p{color:#d7e1da;font-size:14px}
+    .contact{background:var(--green);color:white;text-align:center;padding:72px 0}.contact h2{font:500 clamp(34px,5vw,48px) Georgia;margin:12px 0}.contact p{color:#d7e1da;max-width:560px;margin:0 auto 25px}
+    footer{padding:25px 0;color:#758078;font-size:12px}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+    .wa-float{position:fixed;right:20px;bottom:20px;z-index:5;background:#16864a;color:white;border-radius:50px;padding:14px 18px;box-shadow:0 8px 25px #0002;font-size:14px;font-weight:700}
+    @media(max-width:800px){.hero-grid,.about-grid{grid-template-columns:1fr}.hero{padding:48px 0 60px}.showcase{max-width:500px}.cards{grid-template-columns:1fr}.card{min-height:260px}.steps{grid-template-columns:1fr;gap:22px}.navlinks{display:none}section{padding:60px 0}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+  </style>
+</head>
+<body>
+  <header class="wrap nav">
+    <a class="brand" href="#" aria-label="ALBELRIA, inicio">ALBELRIA</a>
+    <nav class="navlinks" aria-label="Navegación principal">
+      <a href="#servicios">Servicios</a><a href="#como-funciona">Cómo funciona</a><a href="#nosotros">Nosotros</a>
+    </nav>
+    <a class="btn" href="https://wa.me/59160649805?text=Hola%20ALBELRIA%2C%20quiero%20informaci%C3%B3n." target="_blank" rel="noopener">Hablemos por WhatsApp ↗</a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <div class="eyebrow">Soluciones digitales para negocios</div>
+          <h1>Tu negocio merece <em>estar en internet.</em></h1>
+          <p class="lead">Creamos menús con código QR, catálogos digitales y páginas web para que tus clientes encuentren tu negocio, conozcan lo que ofreces y puedan contactarte fácilmente.</p>
+          <div class="hero-actions">
+            <a class="btn" href="#servicios">Ver servicios y precios ↓</a>
+            <a class="btn light" href="https://wa.me/59160649805?text=Hola%20ALBELRIA%2C%20quiero%20una%20cotizaci%C3%B3n." target="_blank" rel="noopener">Solicitar cotización</a>
+          </div>
+          <div class="micro">Atención directa por WhatsApp · Soluciones para Bolivia</div>
+        </div>
+        <div class="showcase" aria-label="Vista ilustrativa de un menú digital">
+          <div class="showcase-top"><span>ALBELRIA / DIGITAL</span><span>01 — 03</span></div>
+          <div class="mock">
+            <div class="mock-label">EJEMPLO DE EXPERIENCIA DIGITAL</div>
+            <h3>Casa Oliva</h3>
+            <div style="font-size:12px;color:#68756e;margin-bottom:15px">Una muestra de cómo puede verse tu negocio en línea.</div>
+            <div class="mock-row"><span>Desayuno de la casa</span><strong>Bs 25</strong></div>
+            <div class="mock-row"><span>Menú del día</span><strong>Bs 30</strong></div>
+            <div class="mock-row"><span>Jugo natural</span><strong>Bs 12</strong></div>
+            <span class="mock-tag">Menú digital · Acceso por QR</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="servicios">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="eyebrow">Qué podemos crear</div>
+          <h2>Una solución práctica para cada negocio.</h2>
+          <p>Elige el servicio que necesitas. Cuéntanos tu idea y te confirmaremos el alcance, el plazo y el precio antes de comenzar.</p>
+        </div>
+        <div class="cards">
+          <article class="card">
+            <div class="icon" aria-hidden="true">▦</div>
+            <h3>Menú digital con QR</h3>
+            <p>Presenta tus platos, productos y precios en una página fácil de abrir desde el celular. Ideal para restaurantes y cafeterías.</p>
+            <div class="price">Bs 99 <small>/ pago único inicial</small></div>
+            <a class="btn" href="https://wa.me/59160649805?text=Hola%20ALBELRIA%2C%20me%20interesa%20un%20men%C3%BA%20digital%20con%20QR." target="_blank" rel="noopener">Solicitar este servicio</a>
+          </article>
+          <article class="card">
+            <div class="icon" aria-hidden="true">▤</div>
+            <h3>Catálogo digital</h3>
+            <p>Muestra tus productos con fotografías, descripciones y precios. Facilita que tus clientes consulten y hagan pedidos por WhatsApp.</p>
+            <div class="price">Bs 149 <small>/ pago único inicial</small></div>
+            <a class="btn" href="https://wa.me/59160649805?text=Hola%20ALBELRIA%2C%20me%20interesa%20un%20cat%C3%A1logo%20digital." target="_blank" rel="noopener">Solicitar este servicio</a>
+          </article>
+          <article class="card">
+            <div class="icon" aria-hidden="true">⌘</div>
+            <h3>Página web para negocio</h3>
+            <p>Una presencia profesional en internet con información de tu negocio, servicios, ubicación y vías de contacto.</p>
+            <div class="price">Bs 299 <small>/ desde · pago único inicial</small></div>
+            <a class="btn" href="https://wa.me/59160649805?text=Hola%20ALBELRIA%2C%20quiero%20una%20p%C3%A1gina%20web%20para%20mi%20negocio." target="_blank" rel="noopener">Solicitar este servicio</a>
+          </article>
+        </div>
+        <p class="micro">Precios de lanzamiento referenciales. El precio final se confirma según contenido, cantidad de productos, funciones y mantenimiento requerido. Dominio, alojamiento y servicios externos pueden tener costos adicionales.</p>
+      </div>
+    </section>
+
+    <section class="band" id="como-funciona">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="eyebrow">Proceso sencillo</div>
+          <h2>De tu idea a una solución publicada.</h2>
+          <p>Trabajamos contigo para definir lo necesario antes de empezar.</p>
+        </div>
+        <div class="steps">
+          <div class="step"><div class="num">01</div><h3>Nos cuentas tu idea</h3><p>Escríbenos por WhatsApp y explícanos qué hace tu negocio y qué necesitas.</p></div>
+          <div class="step"><div class="num">02</div><h3>Definimos el proyecto</h3><p>Revisamos el contenido, las funciones, el precio y el plazo. No comenzamos sin tu aprobación.</p></div>
+          <div class="step"><div class="num">03</div><h3>Lo ponemos en línea</h3><p>Preparamos tu solución, revisamos contigo y coordinamos su publicación.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="nosotros">
+      <div class="wrap about-grid">
+        <div>
+          <div class="eyebrow">Conoce ALBELRIA</div>
+          <h2 style="font:500 clamp(32px,4vw,44px)/1.12 Georgia,serif;margin:12px 0">Tecnología útil, hecha para avanzar.</h2>
+          <p style="color:var(--muted)">ALBELRIA nace con una idea sencilla: acercar herramientas digitales claras y accesibles a personas y negocios. Empezamos creando soluciones web prácticas y queremos crecer junto a quienes confían en nosotros.</p>
+          <a class="btn" href="https://wa.me/59160649805?text=Hola%20ALBELRIA%2C%20quiero%20conocer%20sus%20servicios." target="_blank" rel="noopener">Conocer nuestros servicios</a>
+        </div>
+        <div class="about-panel">
+          <div class="eyebrow" style="color:#d6c49e">Nuestra manera de trabajar</div>
+          <h3>Claro desde el principio.</h3>
+          <p>Conversamos sobre lo que necesitas, acordamos el alcance y te explicamos los costos antes de iniciar. Cada proyecto se desarrolla según sus necesidades reales.</p>
+          <p style="margin-bottom:0"><strong>Contacto comercial</strong><br>WhatsApp: +591 60649805</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contacto">
+      <div class="wrap">
+        <div class="eyebrow" style="color:#d8c69f">Empecemos</div>
+        <h2>Cuéntanos qué quieres crear.</h2>
+        <p>Si tienes un negocio o una idea, conversemos. Te responderemos por WhatsApp para conocer lo que necesitas y preparar una propuesta.</p>
+        <a class="btn" style="background:#f7f5ef;color:#173b32;border-color:#f7f5ef" href="https://wa.me/59160649805?text=Hola%20ALBELRIA%2C%20quiero%20comenzar%20un%20proyecto." target="_blank" rel="noopener">Contactar a ALBELRIA ↗</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap foot"><span>© <span id="year"></span> ALBELRIA. Todos los derechos reservados.</span><span>Soluciones digitales para negocios · Bolivia</span></div>
+  </footer>
+  <a class="wa-float" href="https://wa.me/59160649805?text=Hola%20ALBELRIA%2C%20vengo%20desde%20su%20p%C3%A1gina%20web." target="_blank" rel="noopener" aria-label="Contactar ALBELRIA por WhatsApp">WhatsApp ↗</a>
+  <script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body>
+</html>
